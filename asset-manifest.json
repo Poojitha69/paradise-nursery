@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/paradise-nursery/static/css/main.7da3ab7a.css",
+    "main.js": "/paradise-nursery/static/js/main.ed3505c5.js",
+    "index.html": "/paradise-nursery/index.html",
+    "main.7da3ab7a.css.map": "/paradise-nursery/static/css/main.7da3ab7a.css.map",
+    "main.ed3505c5.js.map": "/paradise-nursery/static/js/main.ed3505c5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7da3ab7a.css",
+    "static/js/main.ed3505c5.js"
+  ]
+}
